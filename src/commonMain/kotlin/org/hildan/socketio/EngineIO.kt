@@ -78,8 +78,7 @@ object EngineIO {
     }
 
     // Base64-encoded binary payloads are supported with 'b' prefix in long-polling mode.
-    // In web socket mode, binary messages should be sent as separate binary frames.
-    @OptIn(ExperimentalEncodingApi::class)
+    // In WebSocket mode, binary messages should be sent as separate binary frames.
     private fun <T> decodeSinglePacket(encodedData: String, deserializePayload: (String) -> T): EngineIOPacket<T> {
         if (encodedData.isBlank()) {
             throw InvalidEngineIOPacketException(encodedData, "The Engine.IO packet is empty")
@@ -137,7 +136,6 @@ object EngineIO {
      * This is meant to be used in web socket mode, where each web socket frame contains a single Engine.IO packet.
      * Binary packets are not allowed because the raw data should just be sent directly as a binary web socket frame.
      */
-    @OptIn(ExperimentalEncodingApi::class)
     fun <T> encodeWsFrame(packet: EngineIOPacket<T>, serializePayload: (T) -> String): String {
         require(packet !is EngineIOPacket.BinaryData) {
             "In web socket mode, binary data must be transferred directly as a binary web socket frame, not " +
@@ -152,10 +150,8 @@ object EngineIO {
      * This is meant to be used in web socket mode, where the raw data is sent directly as a binary web socket frame.
      * Binary data is only encoded as base64 when using the HTTP long-polling mode (see [encodeHttpBatch]).
      */
-    @OptIn(ExperimentalEncodingApi::class)
     fun encodeWsFrame(packet: EngineIOPacket.BinaryData): ByteString = packet.payload
 
-    @OptIn(ExperimentalEncodingApi::class)
     private fun <T> encodeSinglePacket(packet: EngineIOPacket<T>, serializePayload: (T) -> String): String =
         when (packet) {
             is EngineIOPacket.Open -> "0${Json.encodeToString(packet)}"
