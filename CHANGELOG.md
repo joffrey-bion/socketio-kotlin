@@ -1,5 +1,20 @@
 # Change Log
 
+## [3.0.0](https://github.com/joffrey-bion/socketio-kotlin/tree/3.0.0) (2026-11-30)
+[View commits](https://github.com/joffrey-bion/socketio-kotlin/compare/2.8.0...3.0.0)
+
+**Removals:**
+
+- Remove deprecated Kotlin targets: `macosX64`, `watchosX64`, `tvosX64` [\#203](https://github.com/joffrey-bion/socketio-kotlin/issues/203)
+
+**Upgraded dependencies:**
+
+- Bump org.jetbrains.kotlinx:kotlinx\-io\-bytestring from 0.9.2 to 0.9.3 [\#200](https://github.com/joffrey-bion/socketio-kotlin/pull/200) ([@dependabot[bot]](https://github.com/apps/dependabot))
+- Bump org.jetbrains.kotlinx:kotlinx\-serialization\-json from 1.12.0 to 1.13.0 [\#201](https://github.com/joffrey-bion/socketio-kotlin/pull/201) ([@dependabot[bot]](https://github.com/apps/dependabot))
+- Bump org.jetbrains.kotlinx:kotlinx\-serialization\-json from 1.11.0 to 1.12.0 [\#192](https://github.com/joffrey-bion/socketio-kotlin/pull/192) ([@dependabot[bot]](https://github.com/apps/dependabot))
+- Bump org.jetbrains.kotlinx:kotlinx\-io\-bytestring from 0.9.1 to 0.9.2 [\#195](https://github.com/joffrey-bion/socketio-kotlin/pull/195) ([@dependabot[bot]](https://github.com/apps/dependabot))
+- Bump kotlinVersion from 2.4.10 to 2.4.21 [\#190](https://github.com/joffrey-bion/socketio-kotlin/pull/190) ([@dependabot[bot]](https://github.com/apps/dependabot))
+
 ## [2.8.0](https://github.com/joffrey-bion/socketio-kotlin/tree/2.8.0) (2026-07-23)
 [View commits](https://github.com/joffrey-bion/socketio-kotlin/compare/2.7.0...2.8.0)
 
