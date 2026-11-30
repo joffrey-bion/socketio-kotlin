@@ -20,6 +20,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.GH_PAT }} # to bypass branch protection rules to push the changelog
 
       - name: Set up JDK
         uses: actions/setup-java@v6
