@@ -4,7 +4,7 @@ plugins {
     val kotlinVersion = "2.4.21"
     kotlin("multiplatform") version kotlinVersion
     kotlin("plugin.serialization") version kotlinVersion
-    id("org.jetbrains.dokka") version "2.3.0"
+    id("org.jetbrains.dokka") version "2.3.1"
     id("org.hildan.github.changelog") version "3.0.0"
     id("com.vanniktech.maven.publish") version "0.37.0"
     id("ru.vyarus.github-info") version "2.0.0"
